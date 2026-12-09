@@ -1,0 +1,13 @@
+id,timestamp,area_id,latency_ms,packet_loss_fraction,throughput_mbps,jitter_ms,connection_status,data_type,source_ref
+DEMO-001,2026-12-09T10:00:00+07:00,TI-DEMO-01,25,0.0,70,3,Online,Dummy,fixture-v0.1
+DEMO-002,2026-12-09T10:00:00+07:00,TI-DEMO-02,34,0.01,55,4,Online,Dummy,fixture-v0.1
+DEMO-003,2026-12-09T10:00:00+07:00,TI-DEMO-03,28,0.01,65,4,Online,Dummy,fixture-v0.1
+DEMO-004,2026-12-09T10:00:00+07:00,TI-DEMO-04,40,0.01,45,7,Online,Dummy,fixture-v0.1
+DEMO-005,2026-12-09T10:05:00+07:00,TI-DEMO-01,28,0.01,65,4,Online,Dummy,fixture-v0.1
+DEMO-006,2026-12-09T10:05:00+07:00,TI-DEMO-02,90,0.03,18,10,Online,Dummy,fixture-v0.1
+DEMO-007,2026-12-09T10:05:00+07:00,TI-DEMO-03,95,0.08,22,35,Online,Dummy,fixture-v0.1
+DEMO-008,2026-12-09T10:05:00+07:00,TI-DEMO-04,,,,,Tidak diketahui,Dummy,fixture-v0.1
+DEMO-009,2026-12-09T10:10:00+07:00,TI-DEMO-01,35,0.02,40,5,Online,Dummy,fixture-v0.1
+DEMO-010,2026-12-09T10:10:00+07:00,TI-DEMO-02,125,0.05,8,14,Online,Dummy,fixture-v0.1
+DEMO-011,2026-12-09T10:10:00+07:00,TI-DEMO-03,48,0.03,44,22,Online,Dummy,fixture-v0.1
+DEMO-012,2026-12-09T10:10:00+07:00,TI-DEMO-04,,1,,,Offline,Dummy,fixture-v0.1

@@ -1,0 +1,10 @@
+{
+  "schema_version": "1.0-draft",
+  "dataset_version": "fixture-v0.1",
+  "model_version": null,
+  "generation_time": "2026-12-09T08:28:41.074533+00:00",
+  "mode": "Dummy / integration fixture",
+  "source_ref": "generate_fixture.py",
+  "sampling_interval_minutes": 5,
+  "limitation": "Hand-authored UI fixture only. Not UNS measurements, training data, SLA or model evaluation. No predictions, incident durations or complete observation coverage."
+}
