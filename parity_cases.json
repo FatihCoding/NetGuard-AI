@@ -1,0 +1,2657 @@
+[
+  {
+    "id": "NG-01153",
+    "connection_status": "Online",
+    "latency_ms": 52.0,
+    "packet_loss_fraction": 0.06,
+    "throughput_mbps": 31.44,
+    "jitter_ms": 6.59,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01154",
+    "connection_status": "Online",
+    "latency_ms": 76.33,
+    "packet_loss_fraction": 0.0,
+    "throughput_mbps": 17.56,
+    "jitter_ms": 13.28,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01155",
+    "connection_status": "Online",
+    "latency_ms": 86.95,
+    "packet_loss_fraction": 0.0,
+    "throughput_mbps": 29.21,
+    "jitter_ms": 10.69,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01156",
+    "connection_status": "Online",
+    "latency_ms": 87.66,
+    "packet_loss_fraction": 0.02,
+    "throughput_mbps": 29.37,
+    "jitter_ms": 15.52,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01157",
+    "connection_status": "Online",
+    "latency_ms": 105.87,
+    "packet_loss_fraction": 0.06,
+    "throughput_mbps": 24.8,
+    "jitter_ms": 20.53,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01158",
+    "connection_status": "Online",
+    "latency_ms": 90.69,
+    "packet_loss_fraction": 0.0,
+    "throughput_mbps": 47.32,
+    "jitter_ms": 13.18,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01159",
+    "connection_status": "Online",
+    "latency_ms": 86.76,
+    "packet_loss_fraction": 0.03,
+    "throughput_mbps": 40.92,
+    "jitter_ms": 19.03,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01160",
+    "connection_status": "Online",
+    "latency_ms": 70.39,
+    "packet_loss_fraction": 0.05,
+    "throughput_mbps": 14.52,
+    "jitter_ms": 12.45,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01161",
+    "connection_status": "Online",
+    "latency_ms": 71.59,
+    "packet_loss_fraction": 0.03,
+    "throughput_mbps": 17.25,
+    "jitter_ms": 4.86,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01162",
+    "connection_status": "Online",
+    "latency_ms": 72.73,
+    "packet_loss_fraction": 0.02,
+    "throughput_mbps": 38.7,
+    "jitter_ms": 11.09,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01163",
+    "connection_status": "Online",
+    "latency_ms": 67.81,
+    "packet_loss_fraction": 0.01,
+    "throughput_mbps": 44.85,
+    "jitter_ms": 11.88,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01164",
+    "connection_status": "Online",
+    "latency_ms": 102.85,
+    "packet_loss_fraction": 0.06,
+    "throughput_mbps": 34.46,
+    "jitter_ms": 9.58,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01165",
+    "connection_status": "Online",
+    "latency_ms": 45.9,
+    "packet_loss_fraction": 0.02,
+    "throughput_mbps": 59.93,
+    "jitter_ms": 5.02,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01166",
+    "connection_status": "Online",
+    "latency_ms": 59.19,
+    "packet_loss_fraction": 0.05,
+    "throughput_mbps": 55.68,
+    "jitter_ms": 7.06,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01167",
+    "connection_status": "Online",
+    "latency_ms": 45.26,
+    "packet_loss_fraction": 0.0,
+    "throughput_mbps": 41.13,
+    "jitter_ms": 7.66,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01168",
+    "connection_status": "Online",
+    "latency_ms": 55.91,
+    "packet_loss_fraction": 0.0,
+    "throughput_mbps": 46.71,
+    "jitter_ms": 2.83,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01169",
+    "connection_status": "Online",
+    "latency_ms": 57.72,
+    "packet_loss_fraction": 0.0,
+    "throughput_mbps": 53.81,
+    "jitter_ms": 6.88,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01170",
+    "connection_status": "Online",
+    "latency_ms": 36.44,
+    "packet_loss_fraction": 0.03,
+    "throughput_mbps": 40.59,
+    "jitter_ms": 4.47,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01171",
+    "connection_status": "Online",
+    "latency_ms": 49.21,
+    "packet_loss_fraction": 0.02,
+    "throughput_mbps": 52.45,
+    "jitter_ms": 8.1,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01172",
+    "connection_status": "Online",
+    "latency_ms": 42.55,
+    "packet_loss_fraction": 0.0,
+    "throughput_mbps": 36.43,
+    "jitter_ms": 3.81,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01173",
+    "connection_status": "Online",
+    "latency_ms": 57.03,
+    "packet_loss_fraction": 0.0,
+    "throughput_mbps": 46.2,
+    "jitter_ms": 2.68,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01174",
+    "connection_status": "Online",
+    "latency_ms": 37.52,
+    "packet_loss_fraction": 0.02,
+    "throughput_mbps": 51.68,
+    "jitter_ms": 6.98,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01175",
+    "connection_status": "Online",
+    "latency_ms": 38.28,
+    "packet_loss_fraction": 0.01,
+    "throughput_mbps": 43.27,
+    "jitter_ms": 6.41,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01176",
+    "connection_status": "Online",
+    "latency_ms": 42.44,
+    "packet_loss_fraction": 0.0,
+    "throughput_mbps": 54.44,
+    "jitter_ms": 6.27,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01177",
+    "connection_status": "Online",
+    "latency_ms": 62.07,
+    "packet_loss_fraction": 0.13,
+    "throughput_mbps": 43.06,
+    "jitter_ms": 27.06,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01178",
+    "connection_status": "Online",
+    "latency_ms": 108.3,
+    "packet_loss_fraction": 0.03,
+    "throughput_mbps": 45.93,
+    "jitter_ms": 30.88,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01179",
+    "connection_status": "Online",
+    "latency_ms": 108.85,
+    "packet_loss_fraction": 0.02,
+    "throughput_mbps": 58.46,
+    "jitter_ms": 39.59,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01180",
+    "connection_status": "Online",
+    "latency_ms": 53.57,
+    "packet_loss_fraction": 0.13,
+    "throughput_mbps": 40.19,
+    "jitter_ms": 21.85,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01181",
+    "connection_status": "Online",
+    "latency_ms": 36.38,
+    "packet_loss_fraction": 0.07,
+    "throughput_mbps": 41.29,
+    "jitter_ms": 22.41,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01182",
+    "connection_status": "Online",
+    "latency_ms": 103.49,
+    "packet_loss_fraction": 0.01,
+    "throughput_mbps": 39.41,
+    "jitter_ms": 27.18,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01183",
+    "connection_status": "Online",
+    "latency_ms": 88.58,
+    "packet_loss_fraction": 0.05,
+    "throughput_mbps": 45.96,
+    "jitter_ms": 46.24,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01184",
+    "connection_status": "Online",
+    "latency_ms": 102.74,
+    "packet_loss_fraction": 0.03,
+    "throughput_mbps": 28.2,
+    "jitter_ms": 11.9,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01185",
+    "connection_status": "Online",
+    "latency_ms": 113.26,
+    "packet_loss_fraction": 0.12,
+    "throughput_mbps": 55.64,
+    "jitter_ms": 49.41,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01186",
+    "connection_status": "Online",
+    "latency_ms": 107.18,
+    "packet_loss_fraction": 0.09,
+    "throughput_mbps": 37.59,
+    "jitter_ms": 36.6,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01187",
+    "connection_status": "Online",
+    "latency_ms": 53.48,
+    "packet_loss_fraction": 0.06,
+    "throughput_mbps": 53.17,
+    "jitter_ms": 18.46,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01188",
+    "connection_status": "Online",
+    "latency_ms": 54.76,
+    "packet_loss_fraction": 0.06,
+    "throughput_mbps": 48.45,
+    "jitter_ms": 38.35,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01189",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01190",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01191",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01192",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01193",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01194",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01195",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01196",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01197",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01198",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01199",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01200",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01201",
+    "connection_status": "Online",
+    "latency_ms": 42.59,
+    "packet_loss_fraction": 0.01,
+    "throughput_mbps": 48.06,
+    "jitter_ms": 3.05,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01202",
+    "connection_status": "Online",
+    "latency_ms": 27.44,
+    "packet_loss_fraction": 0.01,
+    "throughput_mbps": 64.09,
+    "jitter_ms": 5.89,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01203",
+    "connection_status": "Online",
+    "latency_ms": 36.55,
+    "packet_loss_fraction": 0.01,
+    "throughput_mbps": 61.92,
+    "jitter_ms": 5.32,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01204",
+    "connection_status": "Online",
+    "latency_ms": 37.16,
+    "packet_loss_fraction": 0.0,
+    "throughput_mbps": 60.41,
+    "jitter_ms": 4.64,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01205",
+    "connection_status": "Online",
+    "latency_ms": 45.5,
+    "packet_loss_fraction": 0.0,
+    "throughput_mbps": 71.91,
+    "jitter_ms": 7.73,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01206",
+    "connection_status": "Online",
+    "latency_ms": 45.45,
+    "packet_loss_fraction": 0.0,
+    "throughput_mbps": 72.61,
+    "jitter_ms": 2.32,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01207",
+    "connection_status": "Online",
+    "latency_ms": 38.24,
+    "packet_loss_fraction": 0.02,
+    "throughput_mbps": 73.97,
+    "jitter_ms": 6.74,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01208",
+    "connection_status": "Online",
+    "latency_ms": 46.3,
+    "packet_loss_fraction": 0.04,
+    "throughput_mbps": 65.88,
+    "jitter_ms": 4.12,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01209",
+    "connection_status": "Online",
+    "latency_ms": 40.33,
+    "packet_loss_fraction": 0.0,
+    "throughput_mbps": 71.91,
+    "jitter_ms": 5.91,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01210",
+    "connection_status": "Online",
+    "latency_ms": 37.85,
+    "packet_loss_fraction": 0.0,
+    "throughput_mbps": 55.18,
+    "jitter_ms": 4.41,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01211",
+    "connection_status": "Online",
+    "latency_ms": 45.44,
+    "packet_loss_fraction": 0.05,
+    "throughput_mbps": 61.88,
+    "jitter_ms": 2.23,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01212",
+    "connection_status": "Online",
+    "latency_ms": 38.45,
+    "packet_loss_fraction": 0.05,
+    "throughput_mbps": 61.43,
+    "jitter_ms": 3.19,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01213",
+    "connection_status": "Online",
+    "latency_ms": 56.25,
+    "packet_loss_fraction": 0.03,
+    "throughput_mbps": 20.49,
+    "jitter_ms": 36.5,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01214",
+    "connection_status": "Online",
+    "latency_ms": 176.01,
+    "packet_loss_fraction": 0.04,
+    "throughput_mbps": 34.73,
+    "jitter_ms": 14.83,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01215",
+    "connection_status": "Online",
+    "latency_ms": 161.17,
+    "packet_loss_fraction": 0.15,
+    "throughput_mbps": 26.74,
+    "jitter_ms": 47.23,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01216",
+    "connection_status": "Online",
+    "latency_ms": 62.26,
+    "packet_loss_fraction": 0.03,
+    "throughput_mbps": 43.78,
+    "jitter_ms": 14.94,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01217",
+    "connection_status": "Online",
+    "latency_ms": 93.49,
+    "packet_loss_fraction": 0.06,
+    "throughput_mbps": 18.05,
+    "jitter_ms": 35.34,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01218",
+    "connection_status": "Online",
+    "latency_ms": 53.76,
+    "packet_loss_fraction": 0.08,
+    "throughput_mbps": 30.51,
+    "jitter_ms": 25.29,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01219",
+    "connection_status": "Online",
+    "latency_ms": 58.83,
+    "packet_loss_fraction": 0.04,
+    "throughput_mbps": 15.78,
+    "jitter_ms": 9.41,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01220",
+    "connection_status": "Online",
+    "latency_ms": 87.0,
+    "packet_loss_fraction": 0.12,
+    "throughput_mbps": 13.34,
+    "jitter_ms": 28.0,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01221",
+    "connection_status": "Online",
+    "latency_ms": 68.07,
+    "packet_loss_fraction": 0.08,
+    "throughput_mbps": 42.8,
+    "jitter_ms": 37.84,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01222",
+    "connection_status": "Online",
+    "latency_ms": 179.92,
+    "packet_loss_fraction": 0.13,
+    "throughput_mbps": 45.48,
+    "jitter_ms": 37.7,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01223",
+    "connection_status": "Online",
+    "latency_ms": 55.97,
+    "packet_loss_fraction": 0.1,
+    "throughput_mbps": 28.24,
+    "jitter_ms": 33.35,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01224",
+    "connection_status": "Online",
+    "latency_ms": 108.42,
+    "packet_loss_fraction": 0.1,
+    "throughput_mbps": 23.46,
+    "jitter_ms": 31.56,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01225",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01226",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01227",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01228",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01229",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01230",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01231",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01232",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01233",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01234",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01235",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01236",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01237",
+    "connection_status": "Online",
+    "latency_ms": 120.67,
+    "packet_loss_fraction": 0.04,
+    "throughput_mbps": 15.3,
+    "jitter_ms": 15.57,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01238",
+    "connection_status": "Online",
+    "latency_ms": 80.13,
+    "packet_loss_fraction": 0.02,
+    "throughput_mbps": 25.36,
+    "jitter_ms": 15.91,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01239",
+    "connection_status": "Online",
+    "latency_ms": 95.75,
+    "packet_loss_fraction": 0.03,
+    "throughput_mbps": 26.43,
+    "jitter_ms": 13.84,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01240",
+    "connection_status": "Online",
+    "latency_ms": 73.26,
+    "packet_loss_fraction": 0.02,
+    "throughput_mbps": 22.02,
+    "jitter_ms": 7.03,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01241",
+    "connection_status": "Online",
+    "latency_ms": 114.74,
+    "packet_loss_fraction": 0.02,
+    "throughput_mbps": 10.34,
+    "jitter_ms": 13.96,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01242",
+    "connection_status": "Online",
+    "latency_ms": 96.28,
+    "packet_loss_fraction": 0.01,
+    "throughput_mbps": 10.2,
+    "jitter_ms": 13.6,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01243",
+    "connection_status": "Online",
+    "latency_ms": 89.84,
+    "packet_loss_fraction": 0.02,
+    "throughput_mbps": 8.71,
+    "jitter_ms": 4.66,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01244",
+    "connection_status": "Online",
+    "latency_ms": 101.29,
+    "packet_loss_fraction": 0.03,
+    "throughput_mbps": 29.42,
+    "jitter_ms": 15.51,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01245",
+    "connection_status": "Online",
+    "latency_ms": 77.85,
+    "packet_loss_fraction": 0.01,
+    "throughput_mbps": 26.47,
+    "jitter_ms": 8.18,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01246",
+    "connection_status": "Online",
+    "latency_ms": 123.0,
+    "packet_loss_fraction": 0.06,
+    "throughput_mbps": 21.6,
+    "jitter_ms": 6.73,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01247",
+    "connection_status": "Online",
+    "latency_ms": 93.09,
+    "packet_loss_fraction": 0.01,
+    "throughput_mbps": 22.89,
+    "jitter_ms": 14.2,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01248",
+    "connection_status": "Online",
+    "latency_ms": 80.32,
+    "packet_loss_fraction": 0.06,
+    "throughput_mbps": 22.14,
+    "jitter_ms": 13.6,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01249",
+    "connection_status": "Online",
+    "latency_ms": 36.82,
+    "packet_loss_fraction": 0.02,
+    "throughput_mbps": 67.75,
+    "jitter_ms": 5.26,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01250",
+    "connection_status": "Online",
+    "latency_ms": 36.46,
+    "packet_loss_fraction": 0.0,
+    "throughput_mbps": 71.73,
+    "jitter_ms": 6.29,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01251",
+    "connection_status": "Online",
+    "latency_ms": 31.5,
+    "packet_loss_fraction": 0.02,
+    "throughput_mbps": 58.42,
+    "jitter_ms": 3.66,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01252",
+    "connection_status": "Online",
+    "latency_ms": 25.98,
+    "packet_loss_fraction": 0.01,
+    "throughput_mbps": 64.26,
+    "jitter_ms": 8.58,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01253",
+    "connection_status": "Online",
+    "latency_ms": 27.92,
+    "packet_loss_fraction": 0.0,
+    "throughput_mbps": 62.13,
+    "jitter_ms": 3.8,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01254",
+    "connection_status": "Online",
+    "latency_ms": 31.84,
+    "packet_loss_fraction": 0.02,
+    "throughput_mbps": 65.83,
+    "jitter_ms": 5.21,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01255",
+    "connection_status": "Online",
+    "latency_ms": 30.85,
+    "packet_loss_fraction": 0.02,
+    "throughput_mbps": 48.38,
+    "jitter_ms": 2.76,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01256",
+    "connection_status": "Online",
+    "latency_ms": 33.42,
+    "packet_loss_fraction": 0.0,
+    "throughput_mbps": 74.29,
+    "jitter_ms": 4.17,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01257",
+    "connection_status": "Online",
+    "latency_ms": 28.79,
+    "packet_loss_fraction": 0.03,
+    "throughput_mbps": 75.05,
+    "jitter_ms": 4.83,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01258",
+    "connection_status": "Online",
+    "latency_ms": 31.18,
+    "packet_loss_fraction": 0.0,
+    "throughput_mbps": 74.51,
+    "jitter_ms": 4.07,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01259",
+    "connection_status": "Online",
+    "latency_ms": 32.52,
+    "packet_loss_fraction": 0.0,
+    "throughput_mbps": 75.71,
+    "jitter_ms": 6.42,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01260",
+    "connection_status": "Online",
+    "latency_ms": 38.28,
+    "packet_loss_fraction": 0.0,
+    "throughput_mbps": 71.96,
+    "jitter_ms": 5.13,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01261",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01262",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01263",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01264",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01265",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01266",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01267",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01268",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01269",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01270",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01271",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01272",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01273",
+    "connection_status": "Online",
+    "latency_ms": 78.1,
+    "packet_loss_fraction": 0.05,
+    "throughput_mbps": 50.96,
+    "jitter_ms": 23.91,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01274",
+    "connection_status": "Online",
+    "latency_ms": 141.13,
+    "packet_loss_fraction": 0.08,
+    "throughput_mbps": 26.26,
+    "jitter_ms": 36.06,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01275",
+    "connection_status": "Online",
+    "latency_ms": 58.48,
+    "packet_loss_fraction": 0.16,
+    "throughput_mbps": 36.35,
+    "jitter_ms": 41.94,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01276",
+    "connection_status": "Online",
+    "latency_ms": 105.63,
+    "packet_loss_fraction": 0.05,
+    "throughput_mbps": 31.22,
+    "jitter_ms": 36.97,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01277",
+    "connection_status": "Online",
+    "latency_ms": 149.54,
+    "packet_loss_fraction": 0.02,
+    "throughput_mbps": 39.97,
+    "jitter_ms": 24.52,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01278",
+    "connection_status": "Online",
+    "latency_ms": 139.75,
+    "packet_loss_fraction": 0.16,
+    "throughput_mbps": 24.54,
+    "jitter_ms": 34.47,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01279",
+    "connection_status": "Online",
+    "latency_ms": 148.78,
+    "packet_loss_fraction": 0.07,
+    "throughput_mbps": 38.87,
+    "jitter_ms": 29.41,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01280",
+    "connection_status": "Online",
+    "latency_ms": 83.61,
+    "packet_loss_fraction": 0.03,
+    "throughput_mbps": 32.67,
+    "jitter_ms": 41.25,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01281",
+    "connection_status": "Online",
+    "latency_ms": 76.3,
+    "packet_loss_fraction": 0.01,
+    "throughput_mbps": 68.24,
+    "jitter_ms": 36.48,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01282",
+    "connection_status": "Online",
+    "latency_ms": 74.16,
+    "packet_loss_fraction": 0.1,
+    "throughput_mbps": 62.42,
+    "jitter_ms": 34.79,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01283",
+    "connection_status": "Online",
+    "latency_ms": 153.79,
+    "packet_loss_fraction": 0.05,
+    "throughput_mbps": 35.93,
+    "jitter_ms": 19.34,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01284",
+    "connection_status": "Online",
+    "latency_ms": 106.76,
+    "packet_loss_fraction": 0.0,
+    "throughput_mbps": 54.52,
+    "jitter_ms": 25.29,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01285",
+    "connection_status": "Online",
+    "latency_ms": 93.79,
+    "packet_loss_fraction": 0.03,
+    "throughput_mbps": 18.29,
+    "jitter_ms": 15.38,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01286",
+    "connection_status": "Online",
+    "latency_ms": 72.15,
+    "packet_loss_fraction": 0.01,
+    "throughput_mbps": 7.52,
+    "jitter_ms": 13.28,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01287",
+    "connection_status": "Online",
+    "latency_ms": 81.05,
+    "packet_loss_fraction": 0.02,
+    "throughput_mbps": 11.43,
+    "jitter_ms": 12.47,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01288",
+    "connection_status": "Online",
+    "latency_ms": 71.32,
+    "packet_loss_fraction": 0.02,
+    "throughput_mbps": 15.65,
+    "jitter_ms": 7.53,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01289",
+    "connection_status": "Online",
+    "latency_ms": 78.45,
+    "packet_loss_fraction": 0.06,
+    "throughput_mbps": 23.24,
+    "jitter_ms": 7.97,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01290",
+    "connection_status": "Online",
+    "latency_ms": 80.88,
+    "packet_loss_fraction": 0.05,
+    "throughput_mbps": 24.71,
+    "jitter_ms": 9.84,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01291",
+    "connection_status": "Online",
+    "latency_ms": 119.88,
+    "packet_loss_fraction": 0.02,
+    "throughput_mbps": 20.15,
+    "jitter_ms": 10.05,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01292",
+    "connection_status": "Online",
+    "latency_ms": 66.52,
+    "packet_loss_fraction": 0.03,
+    "throughput_mbps": 8.17,
+    "jitter_ms": 14.78,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01293",
+    "connection_status": "Online",
+    "latency_ms": 99.51,
+    "packet_loss_fraction": 0.07,
+    "throughput_mbps": 23.13,
+    "jitter_ms": 5.64,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01294",
+    "connection_status": "Online",
+    "latency_ms": 102.04,
+    "packet_loss_fraction": 0.02,
+    "throughput_mbps": 29.24,
+    "jitter_ms": 8.35,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01295",
+    "connection_status": "Online",
+    "latency_ms": 65.78,
+    "packet_loss_fraction": 0.02,
+    "throughput_mbps": 28.16,
+    "jitter_ms": 13.03,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01296",
+    "connection_status": "Online",
+    "latency_ms": 66.9,
+    "packet_loss_fraction": 0.05,
+    "throughput_mbps": 29.66,
+    "jitter_ms": 8.24,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01297",
+    "connection_status": "Online",
+    "latency_ms": 174.84,
+    "packet_loss_fraction": 0.05,
+    "throughput_mbps": 27.12,
+    "jitter_ms": 13.98,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01298",
+    "connection_status": "Online",
+    "latency_ms": 91.42,
+    "packet_loss_fraction": 0.2,
+    "throughput_mbps": 20.0,
+    "jitter_ms": 27.06,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01299",
+    "connection_status": "Online",
+    "latency_ms": 55.48,
+    "packet_loss_fraction": 0.13,
+    "throughput_mbps": 60.19,
+    "jitter_ms": 13.33,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01300",
+    "connection_status": "Online",
+    "latency_ms": 118.45,
+    "packet_loss_fraction": 0.1,
+    "throughput_mbps": 42.46,
+    "jitter_ms": 11.72,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01301",
+    "connection_status": "Online",
+    "latency_ms": 205.76,
+    "packet_loss_fraction": 0.03,
+    "throughput_mbps": 51.21,
+    "jitter_ms": 13.39,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01302",
+    "connection_status": "Online",
+    "latency_ms": 164.22,
+    "packet_loss_fraction": 0.13,
+    "throughput_mbps": 35.87,
+    "jitter_ms": 41.87,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01303",
+    "connection_status": "Online",
+    "latency_ms": 102.13,
+    "packet_loss_fraction": 0.09,
+    "throughput_mbps": 69.58,
+    "jitter_ms": 30.67,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01304",
+    "connection_status": "Online",
+    "latency_ms": 82.08,
+    "packet_loss_fraction": 0.1,
+    "throughput_mbps": 13.11,
+    "jitter_ms": 28.63,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01305",
+    "connection_status": "Online",
+    "latency_ms": 113.86,
+    "packet_loss_fraction": 0.06,
+    "throughput_mbps": 64.52,
+    "jitter_ms": 13.83,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01306",
+    "connection_status": "Online",
+    "latency_ms": 72.84,
+    "packet_loss_fraction": 0.0,
+    "throughput_mbps": 48.79,
+    "jitter_ms": 17.01,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01307",
+    "connection_status": "Online",
+    "latency_ms": 122.26,
+    "packet_loss_fraction": 0.13,
+    "throughput_mbps": 26.85,
+    "jitter_ms": 16.77,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01308",
+    "connection_status": "Online",
+    "latency_ms": 99.99,
+    "packet_loss_fraction": 0.05,
+    "throughput_mbps": 22.78,
+    "jitter_ms": 23.05,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01309",
+    "connection_status": "Online",
+    "latency_ms": 48.61,
+    "packet_loss_fraction": 0.02,
+    "throughput_mbps": 33.61,
+    "jitter_ms": 8.51,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01310",
+    "connection_status": "Online",
+    "latency_ms": 37.83,
+    "packet_loss_fraction": 0.0,
+    "throughput_mbps": 55.44,
+    "jitter_ms": 7.48,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01311",
+    "connection_status": "Online",
+    "latency_ms": 44.77,
+    "packet_loss_fraction": 0.0,
+    "throughput_mbps": 51.54,
+    "jitter_ms": 7.21,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01312",
+    "connection_status": "Online",
+    "latency_ms": 37.73,
+    "packet_loss_fraction": 0.02,
+    "throughput_mbps": 51.67,
+    "jitter_ms": 4.2,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01313",
+    "connection_status": "Online",
+    "latency_ms": 50.61,
+    "packet_loss_fraction": 0.01,
+    "throughput_mbps": 41.31,
+    "jitter_ms": 8.11,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01314",
+    "connection_status": "Online",
+    "latency_ms": 40.22,
+    "packet_loss_fraction": 0.02,
+    "throughput_mbps": 38.85,
+    "jitter_ms": 4.06,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01315",
+    "connection_status": "Online",
+    "latency_ms": 41.67,
+    "packet_loss_fraction": 0.01,
+    "throughput_mbps": 59.11,
+    "jitter_ms": 2.47,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01316",
+    "connection_status": "Online",
+    "latency_ms": 51.34,
+    "packet_loss_fraction": 0.01,
+    "throughput_mbps": 59.89,
+    "jitter_ms": 6.18,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01317",
+    "connection_status": "Online",
+    "latency_ms": 34.82,
+    "packet_loss_fraction": 0.0,
+    "throughput_mbps": 42.72,
+    "jitter_ms": 8.14,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01318",
+    "connection_status": "Online",
+    "latency_ms": 43.12,
+    "packet_loss_fraction": 0.0,
+    "throughput_mbps": 57.17,
+    "jitter_ms": 2.19,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01319",
+    "connection_status": "Online",
+    "latency_ms": 40.8,
+    "packet_loss_fraction": 0.02,
+    "throughput_mbps": 45.04,
+    "jitter_ms": 4.03,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01320",
+    "connection_status": "Online",
+    "latency_ms": 38.04,
+    "packet_loss_fraction": 0.01,
+    "throughput_mbps": 40.05,
+    "jitter_ms": 6.35,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01321",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01322",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01323",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01324",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01325",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01326",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01327",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01328",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01329",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01330",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01331",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01332",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01333",
+    "connection_status": "Online",
+    "latency_ms": 100.03,
+    "packet_loss_fraction": 0.06,
+    "throughput_mbps": 16.34,
+    "jitter_ms": 12.08,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01334",
+    "connection_status": "Online",
+    "latency_ms": 74.85,
+    "packet_loss_fraction": 0.02,
+    "throughput_mbps": 17.8,
+    "jitter_ms": 6.37,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01335",
+    "connection_status": "Online",
+    "latency_ms": 92.76,
+    "packet_loss_fraction": 0.02,
+    "throughput_mbps": 24.39,
+    "jitter_ms": 13.32,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01336",
+    "connection_status": "Online",
+    "latency_ms": 61.62,
+    "packet_loss_fraction": 0.01,
+    "throughput_mbps": 26.54,
+    "jitter_ms": 8.29,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01337",
+    "connection_status": "Online",
+    "latency_ms": 72.49,
+    "packet_loss_fraction": 0.09,
+    "throughput_mbps": 5.83,
+    "jitter_ms": 18.16,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01338",
+    "connection_status": "Online",
+    "latency_ms": 104.46,
+    "packet_loss_fraction": 0.04,
+    "throughput_mbps": 10.21,
+    "jitter_ms": 16.18,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01339",
+    "connection_status": "Online",
+    "latency_ms": 100.07,
+    "packet_loss_fraction": 0.03,
+    "throughput_mbps": 22.28,
+    "jitter_ms": 14.27,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01340",
+    "connection_status": "Online",
+    "latency_ms": 83.08,
+    "packet_loss_fraction": 0.05,
+    "throughput_mbps": 24.53,
+    "jitter_ms": 7.77,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01341",
+    "connection_status": "Online",
+    "latency_ms": 74.05,
+    "packet_loss_fraction": 0.05,
+    "throughput_mbps": 15.67,
+    "jitter_ms": 12.5,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01342",
+    "connection_status": "Online",
+    "latency_ms": 106.27,
+    "packet_loss_fraction": 0.08,
+    "throughput_mbps": 18.69,
+    "jitter_ms": 14.06,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01343",
+    "connection_status": "Online",
+    "latency_ms": 63.95,
+    "packet_loss_fraction": 0.06,
+    "throughput_mbps": 31.09,
+    "jitter_ms": 18.27,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01344",
+    "connection_status": "Online",
+    "latency_ms": 59.43,
+    "packet_loss_fraction": 0.01,
+    "throughput_mbps": 27.94,
+    "jitter_ms": 11.11,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01345",
+    "connection_status": "Online",
+    "latency_ms": 105.07,
+    "packet_loss_fraction": 0.14,
+    "throughput_mbps": 69.95,
+    "jitter_ms": 36.56,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01346",
+    "connection_status": "Online",
+    "latency_ms": 123.5,
+    "packet_loss_fraction": 0.11,
+    "throughput_mbps": 12.4,
+    "jitter_ms": 44.16,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01347",
+    "connection_status": "Online",
+    "latency_ms": 57.58,
+    "packet_loss_fraction": 0.03,
+    "throughput_mbps": 26.32,
+    "jitter_ms": 18.84,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01348",
+    "connection_status": "Online",
+    "latency_ms": 33.24,
+    "packet_loss_fraction": 0.02,
+    "throughput_mbps": 27.66,
+    "jitter_ms": 28.23,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01349",
+    "connection_status": "Online",
+    "latency_ms": 144.11,
+    "packet_loss_fraction": 0.01,
+    "throughput_mbps": 58.91,
+    "jitter_ms": 14.69,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01350",
+    "connection_status": "Online",
+    "latency_ms": 62.85,
+    "packet_loss_fraction": 0.03,
+    "throughput_mbps": 39.54,
+    "jitter_ms": 38.02,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01351",
+    "connection_status": "Online",
+    "latency_ms": 42.97,
+    "packet_loss_fraction": 0.07,
+    "throughput_mbps": 19.01,
+    "jitter_ms": 12.2,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01352",
+    "connection_status": "Online",
+    "latency_ms": 57.14,
+    "packet_loss_fraction": 0.26,
+    "throughput_mbps": 68.33,
+    "jitter_ms": 34.05,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01353",
+    "connection_status": "Online",
+    "latency_ms": 125.16,
+    "packet_loss_fraction": 0.06,
+    "throughput_mbps": 56.88,
+    "jitter_ms": 34.36,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01354",
+    "connection_status": "Online",
+    "latency_ms": 65.85,
+    "packet_loss_fraction": 0.09,
+    "throughput_mbps": 61.51,
+    "jitter_ms": 30.35,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01355",
+    "connection_status": "Online",
+    "latency_ms": 124.73,
+    "packet_loss_fraction": 0.13,
+    "throughput_mbps": 10.47,
+    "jitter_ms": 20.4,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01356",
+    "connection_status": "Online",
+    "latency_ms": 109.93,
+    "packet_loss_fraction": 0.05,
+    "throughput_mbps": 21.5,
+    "jitter_ms": 34.33,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01357",
+    "connection_status": "Online",
+    "latency_ms": 130.94,
+    "packet_loss_fraction": 0.01,
+    "throughput_mbps": 15.57,
+    "jitter_ms": 5.94,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01358",
+    "connection_status": "Online",
+    "latency_ms": 107.32,
+    "packet_loss_fraction": 0.01,
+    "throughput_mbps": 19.92,
+    "jitter_ms": 6.53,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01359",
+    "connection_status": "Online",
+    "latency_ms": 67.01,
+    "packet_loss_fraction": 0.06,
+    "throughput_mbps": 23.98,
+    "jitter_ms": 5.78,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01360",
+    "connection_status": "Online",
+    "latency_ms": 65.89,
+    "packet_loss_fraction": 0.05,
+    "throughput_mbps": 25.22,
+    "jitter_ms": 13.37,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01361",
+    "connection_status": "Online",
+    "latency_ms": 113.29,
+    "packet_loss_fraction": 0.03,
+    "throughput_mbps": 30.27,
+    "jitter_ms": 14.74,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01362",
+    "connection_status": "Online",
+    "latency_ms": 124.99,
+    "packet_loss_fraction": 0.02,
+    "throughput_mbps": 29.05,
+    "jitter_ms": 13.43,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01363",
+    "connection_status": "Online",
+    "latency_ms": 69.28,
+    "packet_loss_fraction": 0.01,
+    "throughput_mbps": 14.68,
+    "jitter_ms": 13.46,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01364",
+    "connection_status": "Online",
+    "latency_ms": 121.74,
+    "packet_loss_fraction": 0.06,
+    "throughput_mbps": 29.23,
+    "jitter_ms": 8.24,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01365",
+    "connection_status": "Online",
+    "latency_ms": 104.17,
+    "packet_loss_fraction": 0.03,
+    "throughput_mbps": 21.86,
+    "jitter_ms": 10.78,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01366",
+    "connection_status": "Online",
+    "latency_ms": 97.67,
+    "packet_loss_fraction": 0.02,
+    "throughput_mbps": 27.71,
+    "jitter_ms": 5.4,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01367",
+    "connection_status": "Online",
+    "latency_ms": 94.22,
+    "packet_loss_fraction": 0.0,
+    "throughput_mbps": 35.29,
+    "jitter_ms": 11.69,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01368",
+    "connection_status": "Online",
+    "latency_ms": 135.64,
+    "packet_loss_fraction": 0.02,
+    "throughput_mbps": 18.41,
+    "jitter_ms": 14.87,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01369",
+    "connection_status": "Online",
+    "latency_ms": 32.16,
+    "packet_loss_fraction": 0.01,
+    "throughput_mbps": 59.32,
+    "jitter_ms": 2.28,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01370",
+    "connection_status": "Online",
+    "latency_ms": 38.13,
+    "packet_loss_fraction": 0.0,
+    "throughput_mbps": 47.75,
+    "jitter_ms": 3.09,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01371",
+    "connection_status": "Online",
+    "latency_ms": 34.76,
+    "packet_loss_fraction": 0.0,
+    "throughput_mbps": 63.25,
+    "jitter_ms": 6.2,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01372",
+    "connection_status": "Online",
+    "latency_ms": 35.17,
+    "packet_loss_fraction": 0.03,
+    "throughput_mbps": 51.22,
+    "jitter_ms": 6.71,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01373",
+    "connection_status": "Online",
+    "latency_ms": 38.35,
+    "packet_loss_fraction": 0.01,
+    "throughput_mbps": 51.08,
+    "jitter_ms": 4.58,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01374",
+    "connection_status": "Online",
+    "latency_ms": 35.85,
+    "packet_loss_fraction": 0.01,
+    "throughput_mbps": 64.86,
+    "jitter_ms": 3.48,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01375",
+    "connection_status": "Online",
+    "latency_ms": 37.43,
+    "packet_loss_fraction": 0.01,
+    "throughput_mbps": 44.72,
+    "jitter_ms": 6.1,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01376",
+    "connection_status": "Online",
+    "latency_ms": 35.74,
+    "packet_loss_fraction": 0.02,
+    "throughput_mbps": 70.88,
+    "jitter_ms": 4.39,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01377",
+    "connection_status": "Online",
+    "latency_ms": 44.57,
+    "packet_loss_fraction": 0.01,
+    "throughput_mbps": 54.36,
+    "jitter_ms": 7.18,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01378",
+    "connection_status": "Online",
+    "latency_ms": 38.03,
+    "packet_loss_fraction": 0.0,
+    "throughput_mbps": 56.87,
+    "jitter_ms": 5.93,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01379",
+    "connection_status": "Online",
+    "latency_ms": 43.96,
+    "packet_loss_fraction": 0.01,
+    "throughput_mbps": 55.9,
+    "jitter_ms": 2.44,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01380",
+    "connection_status": "Online",
+    "latency_ms": 39.25,
+    "packet_loss_fraction": 0.0,
+    "throughput_mbps": 53.39,
+    "jitter_ms": 6.15,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01381",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01382",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01383",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01384",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01385",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01386",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01387",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01388",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01389",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01390",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01391",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01392",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01393",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01394",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01395",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01396",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01397",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01398",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01399",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01400",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01401",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01402",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01403",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01404",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "NG-01405",
+    "connection_status": "Online",
+    "latency_ms": 59.89,
+    "packet_loss_fraction": 0.01,
+    "throughput_mbps": 47.93,
+    "jitter_ms": 5.39,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01406",
+    "connection_status": "Online",
+    "latency_ms": 37.29,
+    "packet_loss_fraction": 0.01,
+    "throughput_mbps": 57.01,
+    "jitter_ms": 6.65,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01407",
+    "connection_status": "Online",
+    "latency_ms": 40.04,
+    "packet_loss_fraction": 0.0,
+    "throughput_mbps": 58.73,
+    "jitter_ms": 6.29,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01408",
+    "connection_status": "Online",
+    "latency_ms": 49.14,
+    "packet_loss_fraction": 0.01,
+    "throughput_mbps": 47.48,
+    "jitter_ms": 4.01,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01409",
+    "connection_status": "Online",
+    "latency_ms": 47.6,
+    "packet_loss_fraction": 0.03,
+    "throughput_mbps": 54.38,
+    "jitter_ms": 5.31,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01410",
+    "connection_status": "Online",
+    "latency_ms": 41.37,
+    "packet_loss_fraction": 0.02,
+    "throughput_mbps": 44.15,
+    "jitter_ms": 3.47,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01411",
+    "connection_status": "Online",
+    "latency_ms": 55.95,
+    "packet_loss_fraction": 0.02,
+    "throughput_mbps": 39.4,
+    "jitter_ms": 3.66,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01412",
+    "connection_status": "Online",
+    "latency_ms": 38.74,
+    "packet_loss_fraction": 0.0,
+    "throughput_mbps": 45.16,
+    "jitter_ms": 2.46,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01413",
+    "connection_status": "Online",
+    "latency_ms": 44.09,
+    "packet_loss_fraction": 0.01,
+    "throughput_mbps": 45.51,
+    "jitter_ms": 4.91,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01414",
+    "connection_status": "Online",
+    "latency_ms": 52.02,
+    "packet_loss_fraction": 0.02,
+    "throughput_mbps": 51.74,
+    "jitter_ms": 6.44,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01415",
+    "connection_status": "Online",
+    "latency_ms": 44.88,
+    "packet_loss_fraction": 0.01,
+    "throughput_mbps": 42.19,
+    "jitter_ms": 2.23,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01416",
+    "connection_status": "Online",
+    "latency_ms": 40.7,
+    "packet_loss_fraction": 0.01,
+    "throughput_mbps": 53.49,
+    "jitter_ms": 3.18,
+    "expected_prediction": "Normal"
+  },
+  {
+    "id": "NG-01417",
+    "connection_status": "Online",
+    "latency_ms": 81.29,
+    "packet_loss_fraction": 0.1,
+    "throughput_mbps": 49.94,
+    "jitter_ms": 41.43,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01418",
+    "connection_status": "Online",
+    "latency_ms": 48.45,
+    "packet_loss_fraction": 0.13,
+    "throughput_mbps": 48.82,
+    "jitter_ms": 10.7,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01419",
+    "connection_status": "Online",
+    "latency_ms": 56.1,
+    "packet_loss_fraction": 0.12,
+    "throughput_mbps": 24.37,
+    "jitter_ms": 16.87,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01420",
+    "connection_status": "Online",
+    "latency_ms": 62.34,
+    "packet_loss_fraction": 0.13,
+    "throughput_mbps": 44.29,
+    "jitter_ms": 34.52,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01421",
+    "connection_status": "Online",
+    "latency_ms": 118.92,
+    "packet_loss_fraction": 0.06,
+    "throughput_mbps": 49.69,
+    "jitter_ms": 13.28,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01422",
+    "connection_status": "Online",
+    "latency_ms": 201.94,
+    "packet_loss_fraction": 0.06,
+    "throughput_mbps": 18.36,
+    "jitter_ms": 47.51,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01423",
+    "connection_status": "Online",
+    "latency_ms": 167.96,
+    "packet_loss_fraction": 0.14,
+    "throughput_mbps": 58.31,
+    "jitter_ms": 22.59,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01424",
+    "connection_status": "Online",
+    "latency_ms": 92.27,
+    "packet_loss_fraction": 0.12,
+    "throughput_mbps": 31.74,
+    "jitter_ms": 29.15,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01425",
+    "connection_status": "Online",
+    "latency_ms": 201.63,
+    "packet_loss_fraction": 0.01,
+    "throughput_mbps": 14.16,
+    "jitter_ms": 23.48,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01426",
+    "connection_status": "Online",
+    "latency_ms": 40.53,
+    "packet_loss_fraction": 0.07,
+    "throughput_mbps": 20.73,
+    "jitter_ms": 30.68,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01427",
+    "connection_status": "Online",
+    "latency_ms": 121.6,
+    "packet_loss_fraction": 0.02,
+    "throughput_mbps": 40.99,
+    "jitter_ms": 13.78,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01428",
+    "connection_status": "Online",
+    "latency_ms": 160.05,
+    "packet_loss_fraction": 0.01,
+    "throughput_mbps": 57.92,
+    "jitter_ms": 18.5,
+    "expected_prediction": "Tidak stabil"
+  },
+  {
+    "id": "NG-01429",
+    "connection_status": "Online",
+    "latency_ms": 98.62,
+    "packet_loss_fraction": 0.04,
+    "throughput_mbps": 6.7,
+    "jitter_ms": 14.68,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01430",
+    "connection_status": "Online",
+    "latency_ms": 109.96,
+    "packet_loss_fraction": 0.0,
+    "throughput_mbps": 7.8,
+    "jitter_ms": 6.0,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01431",
+    "connection_status": "Online",
+    "latency_ms": 75.11,
+    "packet_loss_fraction": 0.08,
+    "throughput_mbps": 16.26,
+    "jitter_ms": 7.9,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01432",
+    "connection_status": "Online",
+    "latency_ms": 75.12,
+    "packet_loss_fraction": 0.05,
+    "throughput_mbps": 28.22,
+    "jitter_ms": 7.09,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01433",
+    "connection_status": "Online",
+    "latency_ms": 72.48,
+    "packet_loss_fraction": 0.04,
+    "throughput_mbps": 24.99,
+    "jitter_ms": 14.76,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01434",
+    "connection_status": "Online",
+    "latency_ms": 83.47,
+    "packet_loss_fraction": 0.05,
+    "throughput_mbps": 10.18,
+    "jitter_ms": 16.03,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01435",
+    "connection_status": "Online",
+    "latency_ms": 124.34,
+    "packet_loss_fraction": 0.06,
+    "throughput_mbps": 22.38,
+    "jitter_ms": 6.28,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01436",
+    "connection_status": "Online",
+    "latency_ms": 78.55,
+    "packet_loss_fraction": 0.06,
+    "throughput_mbps": 17.91,
+    "jitter_ms": 7.23,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01437",
+    "connection_status": "Online",
+    "latency_ms": 88.39,
+    "packet_loss_fraction": 0.0,
+    "throughput_mbps": 20.66,
+    "jitter_ms": 7.43,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01438",
+    "connection_status": "Online",
+    "latency_ms": 106.64,
+    "packet_loss_fraction": 0.02,
+    "throughput_mbps": 16.53,
+    "jitter_ms": 12.73,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01439",
+    "connection_status": "Online",
+    "latency_ms": 71.37,
+    "packet_loss_fraction": 0.02,
+    "throughput_mbps": 7.96,
+    "jitter_ms": 14.72,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "NG-01440",
+    "connection_status": "Online",
+    "latency_ms": 111.16,
+    "packet_loss_fraction": 0.05,
+    "throughput_mbps": 18.32,
+    "jitter_ms": 13.81,
+    "expected_prediction": "Lemot"
+  },
+  {
+    "id": "EDGE-Offline",
+    "connection_status": "Offline",
+    "latency_ms": null,
+    "packet_loss_fraction": 1.0,
+    "throughput_mbps": null,
+    "jitter_ms": null,
+    "expected_prediction": "Down"
+  },
+  {
+    "id": "EDGE-Unknown connection",
+    "connection_status": "Tidak diketahui",
+    "latency_ms": 52.0,
+    "packet_loss_fraction": 0.06,
+    "throughput_mbps": 31.44,
+    "jitter_ms": 6.59,
+    "expected_prediction": "Belum dianalisis"
+  },
+  {
+    "id": "EDGE-Missing latency",
+    "connection_status": "Online",
+    "latency_ms": null,
+    "packet_loss_fraction": 0.06,
+    "throughput_mbps": 31.44,
+    "jitter_ms": 6.59,
+    "expected_prediction": "Belum dianalisis"
+  },
+  {
+    "id": "EDGE-Missing throughput",
+    "connection_status": "Online",
+    "latency_ms": 52.0,
+    "packet_loss_fraction": 0.06,
+    "throughput_mbps": null,
+    "jitter_ms": 6.59,
+    "expected_prediction": "Belum dianalisis"
+  },
+  {
+    "id": "EDGE-Missing jitter",
+    "connection_status": "Online",
+    "latency_ms": 52.0,
+    "packet_loss_fraction": 0.06,
+    "throughput_mbps": 31.44,
+    "jitter_ms": null,
+    "expected_prediction": "Belum dianalisis"
+  },
+  {
+    "id": "EDGE-Missing packet loss",
+    "connection_status": "Online",
+    "latency_ms": 52.0,
+    "packet_loss_fraction": null,
+    "throughput_mbps": 31.44,
+    "jitter_ms": 6.59,
+    "expected_prediction": "Belum dianalisis"
+  },
+  {
+    "id": "EDGE-Complete online data",
+    "connection_status": "Online",
+    "latency_ms": 52.0,
+    "packet_loss_fraction": 0.06,
+    "throughput_mbps": 31.44,
+    "jitter_ms": 6.59,
+    "expected_prediction": "Lemot"
+  }
+]
