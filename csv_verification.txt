@@ -1,0 +1,18 @@
+[[72  0  0  0]
+ [ 1 68  3  0]
+ [ 0  8 64  0]
+ [ 0  0  0 72]]
+Accuracy: 95.83%
+Macro F1: 95.82%
+              precision    recall  f1-score   support
+
+      Normal       0.99      1.00      0.99        72
+       Lemot       0.89      0.94      0.92        72
+Tidak stabil       0.96      0.89      0.92        72
+        Down       1.00      1.00      1.00        72
+
+    accuracy                           0.96       288
+   macro avg       0.96      0.96      0.96       288
+weighted avg       0.96      0.96      0.96       288
+
+CSV consistency PASS; independent model/browser tests still required.

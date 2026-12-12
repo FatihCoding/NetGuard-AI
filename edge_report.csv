@@ -1,0 +1,8 @@
+id,expected,actual,result
+EDGE-Offline,Down,Down,PASS
+EDGE-Unknown connection,Belum dianalisis,Belum dianalisis,PASS
+EDGE-Missing latency,Belum dianalisis,Belum dianalisis,PASS
+EDGE-Missing throughput,Belum dianalisis,Belum dianalisis,PASS
+EDGE-Missing jitter,Belum dianalisis,Belum dianalisis,PASS
+EDGE-Missing packet loss,Belum dianalisis,Belum dianalisis,PASS
+EDGE-Complete online data,Lemot,Lemot,PASS

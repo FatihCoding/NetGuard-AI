@@ -1,0 +1,289 @@
+id,predicted_label,anomaly_score,detection_method,model_version,prediction_timestamp
+NG-01153,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01154,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01155,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01156,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01157,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01158,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01159,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01160,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01161,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01162,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01163,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01164,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01165,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01166,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01167,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01168,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01169,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01170,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01171,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01172,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01173,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01174,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01175,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01176,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01177,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01178,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01179,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01180,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01181,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01182,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01183,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01184,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01185,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01186,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01187,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01188,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01189,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01190,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01191,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01192,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01193,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01194,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01195,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01196,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01197,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01198,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01199,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01200,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01201,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01202,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01203,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01204,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01205,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01206,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01207,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01208,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01209,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01210,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01211,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01212,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01213,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01214,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01215,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01216,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01217,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01218,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01219,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01220,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01221,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01222,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01223,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01224,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01225,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01226,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01227,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01228,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01229,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01230,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01231,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01232,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01233,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01234,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01235,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01236,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01237,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01238,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01239,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01240,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01241,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01242,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01243,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01244,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01245,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01246,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01247,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01248,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01249,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01250,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01251,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01252,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01253,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01254,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01255,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01256,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01257,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01258,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01259,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01260,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01261,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01262,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01263,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01264,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01265,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01266,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01267,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01268,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01269,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01270,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01271,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01272,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01273,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01274,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01275,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01276,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01277,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01278,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01279,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01280,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01281,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01282,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01283,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01284,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01285,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01286,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01287,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01288,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01289,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01290,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01291,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01292,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01293,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01294,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01295,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01296,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01297,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01298,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01299,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01300,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01301,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01302,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01303,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01304,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01305,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01306,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01307,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01308,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01309,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01310,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01311,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01312,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01313,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01314,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01315,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01316,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01317,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01318,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01319,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01320,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01321,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01322,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01323,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01324,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01325,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01326,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01327,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01328,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01329,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01330,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01331,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01332,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01333,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01334,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01335,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01336,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01337,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01338,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01339,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01340,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01341,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01342,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01343,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01344,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01345,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01346,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01347,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01348,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01349,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01350,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01351,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01352,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01353,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01354,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01355,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01356,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01357,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01358,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01359,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01360,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01361,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01362,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01363,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01364,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01365,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01366,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01367,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01368,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01369,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01370,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01371,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01372,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01373,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01374,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01375,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01376,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01377,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01378,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01379,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01380,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01381,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01382,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01383,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01384,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01385,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01386,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01387,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01388,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01389,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01390,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01391,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01392,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01393,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01394,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01395,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01396,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01397,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01398,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01399,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01400,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01401,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01402,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01403,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01404,Down,,Rule-based,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01405,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01406,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01407,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01408,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01409,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01410,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01411,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01412,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01413,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01414,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01415,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01416,Normal,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01417,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01418,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01419,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01420,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01421,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01422,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01423,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01424,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01425,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01426,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01427,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01428,Tidak stabil,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01429,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01430,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01431,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01432,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01433,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01434,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01435,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01436,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01437,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01438,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01439,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00
+NG-01440,Lemot,,ML classifier,NetGuard-LR-v1.0,2026-12-13T03:46:53+07:00

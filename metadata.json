@@ -1,10 +1,47 @@
 {
-  "schema_version": "1.0-draft",
-  "dataset_version": "fixture-v0.1",
-  "model_version": null,
-  "generation_time": "2026-12-09T08:28:41.074533+00:00",
-  "mode": "Dummy / integration fixture",
-  "source_ref": "generate_fixture.py",
-  "sampling_interval_minutes": 5,
-  "limitation": "Hand-authored UI fixture only. Not UNS measurements, training data, SLA or model evaluation. No predictions, incident durations or complete observation coverage."
+  "schema_version": "1.0",
+  "dataset_version": "synthetic-v1",
+  "model_version": "NetGuard-LR-v1.0",
+  "generation_time": "2026-12-13T03:46:53+07:00",
+  "mode": "Simulation",
+  "source_ref": "synthetic-v1",
+  "dataset": {
+    "observations": 1440,
+    "episodes": 120,
+    "sessions": 30,
+    "areas": 4,
+    "seed": 42,
+    "interval_minutes": 5,
+    "split": {
+      "train": 864,
+      "validation": 288,
+      "test": 288
+    }
+  },
+  "definitions": {
+    "latency_ms": "Mean RTT of received probes, ms",
+    "packet_loss_fraction": "Fraction of round-trip probes lost, 0–1",
+    "throughput_mbps": "Simulated throughput, Mbps",
+    "jitter_ms": "Mean absolute difference of consecutive valid RTT values, ms; proxy, not standardized RTP jitter"
+  },
+  "config": {
+    "online_probe_count": 100,
+    "rule_baseline": {
+      "jitter_ms_gte": 18,
+      "packet_loss_fraction_gte": 0.07,
+      "latency_ms_gte": 65,
+      "throughput_mbps_lt": 35
+    },
+    "campus_sla_thresholds": null,
+    "alert_priority": "Pending team approval",
+    "anomaly_score": "Not implemented; blank"
+  },
+  "limitations": [
+    "Synthetic data only; no authorized real UNS data",
+    "Balanced classes are not field prevalence",
+    "Observations within episodes are correlated",
+    "Stress variants are derived from the same holdout, not independent tests",
+    "Offline → Down is deterministic",
+    "No confirmed numerical acceptance threshold or independent QA yet"
+  ]
 }
